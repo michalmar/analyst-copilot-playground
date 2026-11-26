@@ -1,18 +1,19 @@
-# Analyst playground
+# Analyst Copilot playground
 
 Univerzální pracovní repo pro systémového nebo byznys analytika: vstupy
 požadavků a incidentů, analytické výstupy a doložená rozhodnutí. **Agent, devět
 skillů i společný katalog zdrojů jsou v pluginu `system-analyst`, ne v tomto
 repu.**
 
-Playground je zatím lokální Git repo bez remote. Není implementací cílového
-systému a nemá automatický přístup k repozitářům, databázím ani trackeru.
+Playground není implementací cílového systému a nemá automatický přístup
+k repozitářům, databázím ani trackeru. Pro reálné analytické případy a interní
+data ho provozuj jako privátní repo s řízeným přístupem.
 
 ## Začít pracovat
 
-1. Otevři tuto složku jako pracovní repo v Copilot aplikaci.
-2. Pokud plugin ještě není dostupný, použij ruční postup v
-   [README sousedního marketplace](../analyst-copilot-marketplace/README.md).
+1. Naklonuj a otevři tuto složku jako pracovní repo v Copilot aplikaci.
+2. Pokud plugin ještě není dostupný, nainstaluj ho z marketplace
+   [`analyst-copilot-marketplace`](https://github.com/michalmar/analyst-copilot-marketplace).
    V **Customize → Installed** ověř dostupnost pluginu, vyber agenta
    `system-analyst` a ověř, že skilly pocházejí z něj.
 3. Samostatně zajisti přístup k potřebným zdrojům. Volitelně zkopíruj

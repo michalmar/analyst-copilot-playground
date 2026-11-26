@@ -2,8 +2,7 @@
 
 Toto repo je pracovní prostor analytika napříč komponentami cílového systému.
 Může sloužit jednomu analytikovi nebo celému týmu. Není to checkout konkrétní
-aplikace ani kopie pluginu. Repo je zatím lokální, bez remote a bez načtených
-externích podkladů.
+aplikace ani kopie pluginu. Tato šablona neobsahuje načtené externí podklady.
 
 ## Rozdělení odpovědnosti
 
