@@ -1,0 +1,22 @@
+schema_version: 1
+template_only: true
+local_repository_bindings:
+  - repository_name: "example-service"
+    host: null
+    organization: null
+    url: null
+    checkout_path: null
+    identity_verified: false
+    access_verified: false
+environment_bindings:
+  - environment: null
+    components:
+      - repository_name: "example-service"
+        release_label: null
+        deployed_revision: null
+        deployment_evidence: null
+connections:
+  git_host: "not-configured"
+  issue_tracker: "not-configured"
+  documentation: "not-configured"
+  database_metadata: "not-configured"
