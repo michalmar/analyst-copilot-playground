@@ -1,9 +1,9 @@
 # Analyst Copilot playground
 
 Univerzální pracovní repo pro systémového nebo byznys analytika: vstupy
-požadavků a incidentů, analytické výstupy a doložená rozhodnutí. **Agent, devět
-skillů i společný katalog zdrojů jsou v pluginu `system-analyst`, ne v tomto
-repu.**
+požadavků a incidentů, analytické výstupy a doložená rozhodnutí. **Agent, skilly,
+společný katalog zdrojů a volitelné Dynamic Workflow jsou v pluginu
+`system-analyst`, ne v tomto repu.**
 
 Playground není implementací cílového systému a nemá automatický přístup
 k repozitářům, databázím ani trackeru. Pro reálné analytické případy a interní
@@ -22,6 +22,10 @@ data ho provozuj jako privátní repo s řízeným přístupem.
 4. Volitelně spusť `assistant-setup` pro doplnění pracovního profilu týmu.
 5. Vyber demo případ nebo vytvoř nový podle
    [`cases/_template/input.md`](cases/_template/input.md).
+
+**Průchozí ukázka:** [DEMO-004 — přechod projektu do stavu „Probíhá“](cases/DEMO-004-portfolio-transition/workflow.md)
+ukazuje stejný syntetický případ s agentem a skillem i s Dynamic Workflow
+z pluginu 0.2.0. Zahrnuje připravené vstupy a místa pro rozhodnutí analytika.
 
 Příklady zadání:
 

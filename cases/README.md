@@ -5,13 +5,14 @@ Každý případ má vlastní adresář a `input.md`. Pro nový případ zkopír
 Používej skutečný klíč z trackeru (např. JIRA), pokud existuje; jinak místní
 identifikátor, nikoli vymyšlený klíč.
 
-Ukázkové demo případy jsou připravené prázdné vstupy pro předvedení scénářů:
+Ukázkové případy zahrnují prázdné šablony i průchozí cvičení:
 
 | Případ | Ukázkový účel | Stav podkladů |
 | --- | --- | --- |
 | [DEMO-001-discovery](DEMO-001-discovery/input.md) | Nový požadavek / úprava (Scénář A) | Ukázková šablona, obsah nenačtený. |
 | [DEMO-002-feature](DEMO-002-feature/input.md) | Nová vlastnost / stav (Scénáře A–D) | Ukázková šablona, obsah nenačtený. |
 | [DEMO-003-l3-incident](DEMO-003-l3-incident/input.md) | Eskalovaná chyba po releasu (Scénář E) | Ukázková šablona, symptomy a release neznámé. |
+| [DEMO-004-portfolio-transition](DEMO-004-portfolio-transition/input.md) | Přechod projektu do stavu „Probíhá“: skill i [Dynamic Workflow](DEMO-004-portfolio-transition/workflow.md). | Syntetický vstup je připravený; rozhodnutí a výstupy vznikají při cvičení. |
 
 ## Výstupy podle potřeby
 

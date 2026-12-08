@@ -1,0 +1,13 @@
+{
+  "mode": "discover",
+  "redacted": true,
+  "caseId": "DEMO-004-portfolio-transition",
+  "sources": [
+    {
+      "id": "S1",
+      "reference": "Syntetická rekonstrukce pravidel portfolia: přechod stavu, termín a ukazatel zdrojů",
+      "version": "demo-v1",
+      "excerpt": "Cíl cvičení: při pokusu zahájit projekt vysvětlit správci portfolia, co ještě chybí. Výukové pravidlo vychází z jednoho dokumentu s pravidly portfolia. Přechod do stavu „Probíhá“ předpokládá existující požadavek, odkaz na něj, dokončené zhodnocení, určeného manažera, vyplněný termín dokončení a alespoň jeden přidělený bod. Popis ukazatele zdrojů zároveň říká, že při nulové alokaci se zobrazuje červené upozornění. Není určeno, zda samotná nula má změnu stavu odmítnout, nebo zda může změna projít s upozorněním. Popis přechodu uvádí termín jako měsíc a dvoumístný rok; popis pole termínu používá čtyřmístný rok. Dosavadní chování aplikace nebylo ověřeno. Výřez se týká pouze ručního pokusu o přechod do stavu „Probíhá“, ne změn alokací, dalších stavů ani integrací."
+    }
+  ]
+}
